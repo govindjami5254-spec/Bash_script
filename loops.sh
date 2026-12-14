@@ -5,6 +5,10 @@ for item in apple banana cherry; do
     echo "Fruit: $item"
 done
 
+for(i=0;i<=1;i++); do
+    echo "$i"
+done
+
 
 count=1
 while [ $count -le 5 ]; do
