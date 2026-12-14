@@ -1,0 +1,21 @@
+#!/bin/bash
+
+
+for item in apple banana cherry; do
+    echo "Fruit: $item"
+done
+
+
+count=1
+while [ $count -le 5 ]; do
+    echo "Count: $count"
+    ((count++))
+done
+
+
+count=1
+until [ $count -gt 5 ]; do
+    echo "Count: $count"
+    ((count++))
+done
+
