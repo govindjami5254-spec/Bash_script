@@ -1,2 +1,2 @@
 # Bash_script
-All bash related scripts will be stored in this repository
+All bash related scripts will be saved in this repository
