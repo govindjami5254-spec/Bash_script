@@ -8,3 +8,5 @@ echo "${name2^^}"
 #lower case
 echo "${name,}"
 echo "${name2,,}"
+
+echo "${name[@]}"
