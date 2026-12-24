@@ -5,7 +5,7 @@ for item in apple banana cherry; do
     echo "Fruit: $item"
 done
 
-read "Enter the number" num
+read "Enter the numbers" num
 for(i=0;i<=num;i++); do
     echo "$i"
 done
