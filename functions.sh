@@ -17,7 +17,7 @@ show_date
 
 # 1. Standard POSIX-compliant syntax (Recommended)
 greet() {
-    echo "Hello, $1!"
+    echo "Hey, $1!"
 }
 
 # 2. Bash-specific syntax using the 'function' keyword
